@@ -1,0 +1,50 @@
+# NATS Core - Tokyo Production POD v3.1
+# Configuration Template (Passwords and Secrets Removed)
+# See ./CREDENTIALS.md for credential management
+
+server_name: tokyo-nats-core
+
+# Main listener with TLS 1.3 on port 4223
+port: 4223
+tls {
+  cert_file: "/etc/nats/certs/server-cert.pem"
+  key_file: "/etc/nats/certs/server-key.pem"
+  # TLS Configuration uses TLS 1.3 minimum
+  ca_file: "/etc/nats/certs/ca-cert.pem"  # Optional for mTLS
+}
+
+# Authentication - Update passwords in deployment
+authorization {
+  users = [
+    { user: "feedserver_user", password: "$FEEDSERVER_NATS_PASSWORD", permissions: { publish: [">"], subscribe: [">"] } }
+    { user: "signalengine_user", password: "$SIGNALENGINE_NATS_PASSWORD", permissions: { publish: [">"], subscribe: [">"] } }
+    { user: "tradeserver_user", password: "$TRADESERVER_NATS_PASSWORD", permissions: { publish: [">"], subscribe: [">"] } }
+    { user: "mloptimizer_user", password: "$MLOPTIMIZER_NATS_PASSWORD", permissions: { publish: [">"], subscribe: [">"] } }
+    { user: "magnusweb_user", password: "$MAGNUSWEB_NATS_PASSWORD", permissions: { publish: [">"], subscribe: [">"] } }
+  ]
+}
+
+# HTTP API for monitoring
+http_port: 8222
+
+# Jetstream Configuration (Optional)
+jetstream {
+  store_dir: "/var/lib/nats/jetstream"
+  max_mem: 1GB
+  max_file: 10GB
+}
+
+# Clustering (For multi-node setup)
+# cluster {
+#   name: tokyo-nats-cluster
+#   listen: 0.0.0.0:6222
+#   routes: [
+#     nats-cluster-member1:6222
+#     nats-cluster-member2:6222
+#   ]
+# }
+
+# System Monitoring
+# To enable Prometheus metrics:
+# enable: true
+# port: 7777

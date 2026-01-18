@@ -1,0 +1,44 @@
+# Binaries
+nats-server
+*.o
+*.a
+*.so
+*.dylib
+
+# Build outputs
+build/
+dist/
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# Certificates and keys (SECURITY)
+*.pem
+*.key
+*.crt
+*.cer
+*.cert
+certs/
+secrets/
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
+*.log
+
+# Configuration (with credentials)
+nats-server.conf
+!config/nats-server.conf.template

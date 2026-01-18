@@ -1,0 +1,120 @@
+Mozilla Public License Version 2.0
+==================================
+
+1. Definitions
+--------------
+
+1.1. "Contributor"
+    means each individual or legal entity that creates, contributes to
+    the creation of, or owns Covered Software.
+
+1.2. "Contributor Version"
+    means the contribution of a Contributor and the claims and other
+    assertions of a Contributor relating to such contribution.
+
+1.3. "Covered Software"
+    means Source Code Form to which the initial Contributor has attached
+    the notice in Exhibit A, the Executable Form of such Source Code
+    Form, and Modifications of such Source Code Form, in each case
+    including portions thereof.
+
+1.4. "Incompatible With Secondary Licenses"
+    means that the initial Contributor has attached the notice described
+    in Exhibit B to the Covered Software; or the Covered Software would
+    need to comply with one or more additional terms or restrictions that
+    are incompatible with the Secondary Licenses.
+
+1.5. "Executable Form"
+    means any form of the work other than Source Code Form.
+
+1.6. "Larger Work"
+    means a work that combines Covered Software with other material, in
+    a separate file or files, that is not Covered Software.
+
+1.7. "License"
+    means this document.
+
+1.8. "Licensor"
+    means the copyright owner or entity authorized by the copyright owner
+    that is granting the License.
+
+1.9. "Modifications"
+    means any of the following:
+    (a) any file, or portion thereof, that results from an addition to,
+        deletion from, or modification of the contents of Covered
+        Software; or
+    (b) any new file, or portion thereof, that includes any Covered
+        Software.
+
+1.10. "Patent Claims" of a Contributor
+    means any patent claim(s), including cost of prosecution, defending
+    settled judgments or stipulated judgments, owned or controlled by
+    the Contributor, whether acquired before or after the date of this
+    License declaration and whether acquired directly or by operation
+    of law, assignment, or otherwise.
+
+2. License Grants and Conditions
+--------------------------------
+
+2.1. Grants
+
+Each Contributor hereby grants You a world-wide, royalty-free,
+non-exclusive license:
+
+(a) under intellectual property rights (other than patent or trademark)
+    Licensable by such Contributor to use, reproduce, modify, display,
+    perform, sublicense and distribute the Covered Software made by such
+    Contributor (or portions thereof) either on an unmodified basis,
+    with Modifications, or as part of a Larger Work; and
+
+(b) under Patent Claims of such Contributor to make, have made, use, offer
+    to sell, sell, import, and otherwise transfer either its Contributions
+    or its Contributor Version.
+
+2.2. Effective Date
+
+The licenses granted in Section 2.1 with respect to any Covered Software
+commence on the date such Covered Software is first distributed under the
+terms of this License unless such Covered Software was previously
+distributed under the terms of this License by such Contributor. In that
+case, the licenses granted in Section 2.1 are retroactive to the extent
+permissible under applicable law.
+
+2.3. Limitations of Grant
+
+The licenses granted in this Section 2 are the only rights granted under
+this License. No additional rights or licenses will be implied from the
+distribution or licensing of Covered Software under this License.
+
+3. Responsibilities
+--------------------
+
+3.1. Distribution of Source Form with Notices
+
+Each Contributor must retain in the Covered Software all copyright, patent,
+trademark, and attribution notices that are present in the Covered Software.
+
+3.2. Distribution of Executable Form
+
+If You distribute Covered Software in Executable Form then:
+
+(a) such Covered Software must also be made available in Source Code Form,
+    and You must inform recipients of the Executable Form how they can
+    obtain a copy of such Source Code Form by reasonable means in a timely
+    manner, at a charge no more than the cost of distribution to the
+    recipient; and
+
+(b) You may distribute such Executable Form under the terms of this License,
+    or sublicense it under different terms, provided that the license for
+    the Executable Form does not attempt to limit or alter the recipients'
+    rights in the Source Code Form under this License.
+
+4. Inability to Comply Due to Statute or Regulation
+-----------------------------------------------------
+
+If it is impossible for You to comply with any of the terms of this License
+with respect to some or all of the Covered Software due to statute, judicial
+order, or regulation then You must: (a) comply with the terms of this License
+to the maximum extent possible; and (b) describe the limitations and the code
+they affect.
+
